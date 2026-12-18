@@ -1,0 +1,4 @@
+interface:
+  display_name: "Figma — leitura otimizada"
+  short_description: "Lê designs do Figma com fidelidade e baixo consumo de tokens"
+  default_prompt: "Leia a seleção do Figma de forma econômica, combinando contexto estruturado e validação visual."
